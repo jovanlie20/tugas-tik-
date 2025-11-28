@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kantin Sewi - Administrasi Pembiayaan</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- Menghubungkan file JavaScript untuk logika perhitungan -->
+    <script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="layout-header">
+        <div class="halamanlogo">
+            <img src="logo.png" alt="Logo Kantin Sewi">
+            <h1>Kantin Sewi</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html">Pemesanan</a></li>
+                <li><a href="admin.html" class="aktif">Administrasi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- FORM ADMINISTRASI PEMBIAYAAN -->
+    <section class="konten-form">
+        <h2>Administrasi Pembiayaan Catering</h2>
+        <p>Menghitung total pembayaran berdasarkan jumlah porsi dan harga per porsi.</p>
+
+        <!-- Form kasir sederhana -->
+        <div class="halaman-admin">
+            <!-- Input nama customer -->
+            <label>Nama Customer :</label>
+            <input type="text" id="namaCustomer" placeholder="Isi nama customer">
+
+            <!-- Input nama paket -->
+            <label>Nama Paket :</label>
+            <input type="text" id="namaPaket" placeholder="Contoh: Paket Sehat">
+
+            <!-- Input jumlah porsi -->
+            <label>Jumlah Porsi :</label>
+            <input type="text" id="qty" placeholder="Contoh: 10">
+
+            <!-- Input harga per porsi -->
+            <label>Harga per Porsi :</label>
+            <input type="text" id="harga" placeholder="Contoh: 22000">
+
+            <!-- Tombol proses untuk menghitung total (memanggil fungsi JS) -->
+            <button type="button" onclick="hitungTotal()">Proses</button>
+
+            <!-- Tempat menampilkan hasil perhitungan total -->
+            <p>Total Bayar :</p>
+            <div id="hasil">0</div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="sosmed">
+            <span>IG: @kantinsewi</span> |
+            <span>FB: Kantin Sewi</span> |
+            <span>TikTok: @kantinsewi</span>
+        </div>
+    </footer>
+
+</body>
+</html>

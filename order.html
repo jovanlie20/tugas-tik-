@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kantin Sewi - Pemesanan</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="layout-header">
+        <div class="halamanlogo">
+            <img src="logo.png" alt="Logo Kantin Sewi">
+            <h1>Kantin Sewi</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html" class="aktif">Pemesanan</a></li>
+                <li><a href="admin.html">Administrasi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- FORM PEMESANAN SEDERHANA (TANPA JS, HANYA TAMPILAN) -->
+    <section class="konten-form">
+        <h2>Form Pemesanan Catering</h2>
+        <p>Isi data berikut untuk melakukan pemesanan.</p>
+
+        <form>
+            <!-- Input nama pemesan -->
+            <label>Nama Pemesan</label>
+            <input type="text" placeholder="Isi nama pemesan">
+
+            <!-- Input nomor kontak -->
+            <label>No. HP / WA</label>
+            <input type="text" placeholder="Isi nomor HP atau WA">
+
+            <!-- Pilihan paket -->
+            <label>Paket Catering</label>
+            <select>
+                <option>Paket Hemat</option>
+                <option>Paket Sehat</option>
+                <option>Paket Premium</option>
+                <option>Paket Snack Pagi</option>
+            </select>
+
+            <!-- Jumlah porsi -->
+            <label>Jumlah Porsi</label>
+            <input type="number" min="1" placeholder="Isi jumlah porsi">
+
+            <!-- Tanggal acara -->
+            <label>Tanggal Acara</label>
+            <input type="date">
+
+            <!-- Keterangan tambahan -->
+            <label>Keterangan Tambahan</label>
+            <textarea rows="3" placeholder="Contoh: tanpa pedas, khusus vegetarian, dll."></textarea>
+
+            <!-- Tombol submit (belum terhubung ke backend, hanya tampilan) -->
+            <button type="submit">Kirim Pemesanan</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="sosmed">
+            <span>IG: @kantinsewi</span> |
+            <span>FB: Kantin Sewi</span> |
+            <span>TikTok: @kantinsewi</span>
+        </div>
+    </footer>
+
+</body>
+</html>

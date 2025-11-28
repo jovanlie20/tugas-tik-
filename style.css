@@ -1,0 +1,351 @@
+/* Menghilangkan margin/padding default dan merapikan box */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Mengatur font dasar dan warna background body */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: whitesmoke;
+}
+
+/* Mengatur efek scroll halus saat klik anchor (jika ada) */
+html{
+    scroll-behavior: smooth;
+}
+
+/* HEADER (logo + nav) menggunakan flex agar sejajar */
+.layout-header{
+    display: flex;                 /* Mengatur elemen di dalam header menjadi satu baris */
+    justify-content: space-between;/* Memberi jarak antara logo dan menu navigasi */
+    align-items: center;           /* Meratakan elemen secara vertikal */
+    background-color: white;       /* Warna background header */
+    padding: 10px 20px;            /* Ruang di dalam header */
+    position: sticky;              /* Menempel di atas saat di-scroll */
+    top: 0;                        /* Posisi nempel di paling atas */
+    z-index: 10;                   /* Agar header berada di atas konten lain */
+}
+
+/* Container logo + judul perusahaan */
+.halamanlogo{
+    display: flex;                 /* Logo dan teks disusun horizontal */
+    align-items: center;           /* Vertikal rata tengah */
+    gap: 10px;                     /* Jarak antara logo dan teks */
+}
+
+/* Ukuran logo perusahaan */
+.halamanlogo img{
+    width: 70px;
+    height: 70px;
+}
+
+/* Style judul perusahaan di header */
+.halamanlogo h1{
+    font-size: 20px;
+    color: #6b2500;                /* Warna coklat tua seperti logo */
+}
+
+/* Mengatur tampilan list navigasi */
+nav ul{
+    display: flex;                 /* Susun menu secara horizontal */
+    list-style: none;              /* Hilangkan bullet point */
+    gap: 10px;                     /* Jarak antar menu */
+    font-family: "Yu Gothic UI Semibold", sans-serif;
+    font-size: 14px;
+}
+
+/* Style setiap link menu */
+nav ul li a{
+    text-decoration: none;         /* Hilangkan garis bawah */
+    color: darkblue;
+    padding: 5px 10px;             /* Ruang di sekitar teks */
+}
+
+/* Link menu saat diarahkan mouse */
+nav ul li a:hover{
+    color: darkgoldenrod;
+}
+
+/* Link menu aktif (halaman sedang dibuka) */
+nav ul li a.aktif{
+    border-bottom: 2px solid darkgoldenrod; /* Garis bawah sebagai penanda aktif */
+}
+
+/* BAGIAN HERO DENGAN BACKGROUND GAMBAR DAN ANIMASI */
+/* Container hero full lebar */
+.hero-slide{
+    width: 100%;
+    height: 350px;
+    background-image: url("https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=600&fit=crop");/* Gambar awal, bisa diganti */
+    background-size: cover;            /* Gambar menutupi area */
+    background-position: center;
+    animation: slide 15s infinite;     /* Mengatur animasi ganti gambar */
+    display: flex;                     /* Untuk menempatkan teks di dalam */
+    align-items: center;               /* Teks rata tengah vertikal */
+    padding: 0 50px;                   /* Ruang sisi kiri kanan */
+}
+
+/* Teks di dalam hero */
+.hero-text{
+    max-width: 500px;                  /* Batas lebar teks */
+    background-color: rgba(255,255,255,0.8); /* Background putih transparan */
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Judul di hero */
+.hero-text h2{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Paragraf di hero */
+.hero-text p{
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Tombol utama di hero */
+.btn-utama{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #c96a07;         /* Warna oranye */
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Efek hover pada tombol */
+.btn-utama:hover{
+    background-color: #8a4802;
+}
+
+/* Animasi ganti gambar hero */
+@keyframes slide{
+    0%{
+        background-image: url("https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=600&fit=crop");
+    }
+    33%{
+        background-image: url("https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&h=600&fit=crop");
+    }
+    66%{
+        background-image: url("https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=1200&h=600&fit=crop");
+    }
+    100%{
+        background-image: url("https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=600&fit=crop");
+    }
+}
+
+/* SECTION dua kolom (gambar + teks) */
+.konten-dua-kolom{
+    width: 100%;
+    background-color: black;       /* Mengikuti contoh halamansatu */
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
+}
+
+/* Kolom gambar */
+.kolom-gambar{
+    width: 50%;
+    padding: 20px 40px;
+    background-color: ghostwhite;
+}
+
+/* Gambar di kolom gambar */
+.kolom-gambar img{
+    width: 100%;
+    height: auto;
+}
+
+/* Kolom teks */
+.kolom-teks{
+    width: 50%;
+    padding: 20px 40px;
+    background-color: white;
+}
+
+/* Judul di kolom teks */
+.kolom-teks h2{
+    font-family: "Adobe Garamond Pro", serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Paragraf di kolom teks */
+.kolom-teks p{
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 10px;
+}
+
+/* LIST keunggulan */
+.kolom-teks ul{
+    margin-left: 20px;
+}
+
+/* SECTION keunggulan (3 card) */
+.keunggulan{
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Judul keunggulan */
+.keunggulan h2{
+    margin-bottom: 20px;
+}
+
+/* Grid untuk card keunggulan */
+.grid-keunggulan{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;               /* Agar responsive di layar kecil */
+}
+
+/* Card keunggulan */
+.card-keunggulan{
+    background-color: white;
+    padding: 15px;
+    width: 250px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Judul card keunggulan */
+.card-keunggulan h3{
+    margin-bottom: 10px;
+}
+
+/* SECTION judul halaman */
+.judul-halaman{
+    text-align: center;
+    padding: 20px;
+}
+
+/* GRID menu di halaman menu */
+.grid-menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 20px 40px 20px;
+}
+
+/* Card menu */
+.card-menu{
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Nama paket menu */
+.card-menu h3{
+    margin-bottom: 8px;
+}
+
+/* Harga menu diberi penekanan */
+.card-menu .harga{
+    margin-top: 8px;
+    font-weight: bold;
+    color: darkgreen;
+}
+
+/* SECTION form (pemesanan dan admin) */
+.konten-form{
+    padding: 20px;
+}
+
+/* Judul form */
+.konten-form h2{
+    margin-bottom: 10px;
+}
+
+/* Deskripsi singkat form */
+.konten-form p{
+    margin-bottom: 15px;
+}
+
+/* Style form umum (order.html) */
+.konten-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 400px;
+}
+
+/* Label form */
+.konten-form label{
+    font-size: 14px;
+}
+
+/* Input, select, textarea form */
+.konten-form input,
+.konten-form select,
+.konten-form textarea{
+    padding: 6px 8px;
+    font-size: 14px;
+}
+
+/* Tombol form */
+.konten-form button{
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #c96a07;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Hover tombol form */
+.konten-form button:hover{
+    background-color: #8a4802;
+}
+
+/* STYLE khusus halaman admin kasir */
+.halaman-admin{
+    width: 100%;
+    max-width: 400px;
+    background-color: whitesmoke;
+    padding: 15px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Input di halaman admin */
+.halaman-admin input{
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 6px 8px;
+}
+
+/* Tombol di halaman admin */
+.halaman-admin button{
+    margin-right: 5px;
+}
+
+/* Hasil perhitungan total */
+#hasil{
+    background-color: white;
+    padding: 8px;
+    border-radius: 4px;
+    min-height: 25px;
+}
+
+/* FOOTER umum */
+.footer{
+    background-color: #6b2500;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Baris sosmed */
+.footer .sosmed{
+    margin-bottom: 5px;
+}
